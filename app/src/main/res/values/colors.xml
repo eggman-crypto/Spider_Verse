@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#FFF7F8F5</color>
+    <color name="app_dark">#FF223125</color>
+    <color name="spider_ink">#223125</color>
+    <color name="spider_accent">#527449</color>
+    <color name="spider_panel">#A1C0C2</color>
+    <color name="spider_paper">#F7F8F5</color>
+    <color name="spider_dark_ink">#E0EEE1</color>
+    <color name="spider_dark_accent">#A1C997</color>
+    <color name="spider_dark_panel">#334B4D</color>
+    <color name="spider_dark_paper">#1B261F</color>
+    <color name="spider_dark_header">#101B15</color>
+</resources>
